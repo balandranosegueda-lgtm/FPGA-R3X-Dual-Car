@@ -1,0 +1,6 @@
+# vsim -c work.tb_obstacle -do "set BreakOnAssertion 2; run 400 us; quit -f" -l <transcript>
+# Start time: 13:44:40 on Dec 29,2026
+# ** Failure: no braking
+#    Time: 4720 ns  Iteration: 0  Process: /tb_obstacle/line__26 File: <verification-copy>/sim/tb_obstacle.vhd
+# End time: 13:44:43 on Dec 29,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0

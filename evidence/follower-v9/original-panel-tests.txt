@@ -1,0 +1,22 @@
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(38): (vcom-1272) Length of formal "sw" is 7; length of actual is 6.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(91): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(94): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(97): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(100): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(101): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(102): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(104): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(105): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(106): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(108): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(130): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(132): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(135): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(136): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(137): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(138): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(139): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(140): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(141): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error (suppressible): <verification-copy>/sim/tb_panel_car.vhd(144): (vcom-1272) Length of expected is 6; length of actual is 4.
+** Error: <verification-copy>/sim/tb_panel_car.vhd(148): VHDL Compiler exiting

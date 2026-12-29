@@ -1,0 +1,14 @@
+db/
+incremental_db/
+output_files/
+work/
+sim_run/
+*.wlf
+*.qws
+transcript
+*.bak
+*.tmp
+.env
+.env.*
+*.pem
+*.key

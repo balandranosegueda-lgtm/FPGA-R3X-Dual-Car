@@ -1,0 +1,23 @@
+[tb_leader.log]
+# vsim -c -quiet -l tb_leader.log work.tb_leader -do "set BreakOnAssertion 2; run -all; quit -f"
+# Start time: 13:36:34 on Dec 29,2026
+# set BreakOnAssertion 2
+# 2
+#  run -all
+# ** Note: PASS trial 1 lap 1 branch 850
+#    Time: 41840 ns  Iteration: 0  Instance: /tb_leader
+# ** Note: PASS trial 1 lap 2 branch 450
+#    Time: 88660 ns  Iteration: 0  Instance: /tb_leader
+# ** Note: PASS trial 1 lap 3 branch 900
+#    Time: 136480 ns  Iteration: 0  Instance: /tb_leader
+# ** Note: PASS trial 2 lap 1 branch 950
+#    Time: 178320 ns  Iteration: 0  Instance: /tb_leader
+# ** Note: PASS trial 2 lap 2 branch 500
+#    Time: 224700 ns  Iteration: 0  Instance: /tb_leader
+# ** Note: PASS trial 2 lap 3 branch 1050
+#    Time: 272520 ns  Iteration: 0  Instance: /tb_leader
+# ** Note: PASS tb_leader
+#    Time: 272520 ns  Iteration: 0  Instance: /tb_leader
+#  quit -f
+# End time: 13:36:34 on Dec 29,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

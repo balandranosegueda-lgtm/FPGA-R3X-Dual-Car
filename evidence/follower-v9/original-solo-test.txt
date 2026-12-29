@@ -1,0 +1,17 @@
+[results.log]
+# vsim -c work.tb_solo_course -do "do check.do" -l results.log
+# Start time: 13:37:13 on Dec 29,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.config(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_solo_course(test)
+# Loading work.line_follow(rtl)
+# Loading work.solo_course(rtl)
+# ** Fatal: (vsim-3421) Value 700 for open_speed is out of range 850 to 1200.
+#    Time: 0 ps  Iteration: 0  Signal: /tb_solo_course/dut/open_speed File: <verification-copy>/rtl/solo_course.vhd Line: 18
+# FATAL ERROR while loading design
+# Error loading design
+# End time: 13:37:14 on Dec 29,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0

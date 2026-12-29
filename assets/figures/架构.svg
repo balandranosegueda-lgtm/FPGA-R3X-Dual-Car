@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title desc">
+<title id="title">R3X 双车控制与通信</title><desc id="desc">Quartus 18.1 · 头车 V3 与从车 V9 · E1 / 50 MHz · us、ms、sample 为使能</desc>
+<style>
+text{font-family:'Microsoft YaHei UI','Noto Sans CJK SC',sans-serif;fill:#17273b}.title{font-size:30px;font-weight:700}.subtitle{font-size:14px;fill:#405672}.node-title{font-size:15px;font-weight:700}.code{font-family:Consolas,'Microsoft YaHei UI',monospace;font-size:12px;fill:#36536d}.copy{font-size:13px;fill:#405672}.section{font-size:15px;font-weight:700;fill:#214870}.node{fill:#fff;stroke:#8eabc1;stroke-width:1.2}.signal{fill:#e2f4ee;stroke:#24836f}.decision{fill:#e8efff;stroke:#456db1}.stop{fill:#fcece4;stroke:#a95137}.edge{fill:none;stroke:#476985;stroke-width:1.7;stroke-linejoin:round}.radio{stroke:#1d836e;stroke-dasharray:7 5}.wave{stroke:#086c87;stroke-width:2.5;fill:none}.trace2{stroke:#347f54}.grid{stroke:#a5b7c9;stroke-width:1;stroke-dasharray:4 4}
+</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#476985"/></marker></defs>
+<rect width="1120" height="520" fill="#f6f9fc"/>
+<text x="30" y="49" class="title" >R3X 双车控制与通信</text><text x="31" y="76" class="subtitle" >Quartus 18.1 · 头车 V3 与从车 V9 · E1 / 50 MHz · us、ms、sample 为使能</text>
+<g><rect x="30" y="111" width="205" height="62" rx="11" class="node "/><text x="45" y="136" class="node-title" >同步与时基</text><text x="45" y="158" class="code" >inputs · tick_gen</text></g>
+<g><rect x="30" y="204" width="205" height="62" rx="11" class="node "/><text x="45" y="229" class="node-title" >灰度采样</text><text x="45" y="251" class="code" >gray_scan → line_follow</text></g>
+<g><rect x="30" y="292" width="205" height="62" rx="11" class="node "/><text x="45" y="317" class="node-title" >左右编码器</text><text x="45" y="339" class="code" >encoder_ab × 2</text></g>
+<g><rect x="30" y="380" width="205" height="62" rx="11" class="node "/><text x="45" y="405" class="node-title" >超声波测距</text><text x="45" y="427" class="code" >sr04_core</text></g>
+<g><rect x="303" y="204" width="210" height="62" rx="11" class="node decision"/><text x="318" y="229" class="node-title" >路线与圈次</text><text x="318" y="251" class="code" >solo_course</text></g>
+<g><rect x="303" y="292" width="210" height="62" rx="11" class="node decision"/><text x="318" y="317" class="node-title" >比赛启停监督</text><text x="318" y="339" class="code" >race_fsm</text></g>
+<g><rect x="303" y="380" width="210" height="62" rx="11" class="node decision"/><text x="318" y="405" class="node-title" >纵向跟距</text><text x="318" y="427" class="code" >pace / obstacle_limit</text></g>
+<g><rect x="580" y="246" width="235" height="66" rx="11" class="node signal"/><text x="595" y="271" class="node-title" >方向混合与驱动门控</text><text x="595" y="293" class="code" >car_top · tl / tr / drive</text></g>
+<g><rect x="875" y="246" width="210" height="66" rx="11" class="node "/><text x="890" y="271" class="node-title" >两轮独立速度环</text><text x="890" y="293" class="code" >speed_pi × 2</text></g>
+<g><rect x="875" y="345" width="210" height="66" rx="11" class="node "/><text x="890" y="370" class="node-title" >电机 PWM 与 STBY</text><text x="890" y="392" class="code" >motor_pwm × 2</text></g>
+<g><rect x="580" y="111" width="235" height="62" rx="11" class="node signal"/><text x="595" y="136" class="node-title" >头车发启停字节</text><text x="595" y="158" class="code" >bt_leader_tx → uart</text></g>
+<g><rect x="875" y="111" width="210" height="62" rx="11" class="node signal"/><text x="890" y="136" class="node-title" >从车接收运动许可</text><text x="890" y="158" class="code" >bt_run_rx</text></g>
+<path d="M132 173 V204" class="edge " marker-end="url(#arrow)"/>
+<path d="M235 235 H303" class="edge " marker-end="url(#arrow)"/>
+<path d="M235 320 H262 V253 H303" class="edge " marker-end="url(#arrow)"/>
+<path d="M235 411 H303" class="edge " marker-end="url(#arrow)"/>
+<path d="M407 266 V292" class="edge " marker-end="url(#arrow)"/>
+<path d="M407 354 V380" class="edge " marker-end="url(#arrow)"/>
+<path d="M513 237 H552 V259 H580" class="edge " marker-end="url(#arrow)"/>
+<path d="M513 323 H554 V284 H580" class="edge " marker-end="url(#arrow)"/>
+<path d="M513 411 H559 V301 H580" class="edge " marker-end="url(#arrow)"/>
+<path d="M815 279 H875" class="edge " marker-end="url(#arrow)"/>
+<path d="M980 312 V345" class="edge " marker-end="url(#arrow)"/>
+<path d="M815 142 H875" class="edge radio" marker-end="url(#arrow)"/>
+<path d="M697 246 V173" class="edge " marker-end="url(#arrow)"/>
+<path d="M980 173 V202 H538 V307 H513" class="edge " marker-end="url(#arrow)"/>
+<path d="M980 411 V457 H259 V331 H235" class="edge " marker-end="url(#arrow)"/>
+<text x="709" y="191" class="copy" >首次驱动 / 比赛退出</text>
+<text x="846" y="99" class="copy" text-anchor="middle">蓝牙透传</text>
+<text x="497" y="478" class="copy" >车轮运动 → A/B 反馈</text>
+<text x="30" y="499" class="subtitle" >同一控制图用于解释两套工程。头车走发送支路，从车走接收支路，现场无线连接证据见文档 11。</text>
+</svg>

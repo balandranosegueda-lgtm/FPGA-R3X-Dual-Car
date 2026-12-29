@@ -1,0 +1,6 @@
+[jtag_download_follower_latest_retry.log]
+    Info: Processing started: Mon Dec 28 19:33:49 2026
+Info: Command: quartus_pgm -c 1 -m JTAG -o p;output_files/car.sof@1
+Info (213011): Using programming file output_files/car.sof with checksum 0x002CF714 for device EP4CE6F17@1
+Info (209011): Successfully performed operation(s)
+Info: Quartus Prime Programmer was successful. 0 errors, 0 warnings

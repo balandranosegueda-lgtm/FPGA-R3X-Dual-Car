@@ -1,0 +1,23 @@
+[program_flash_v3_20261228_103301.log]
+    Info: Processing started: Mon Dec 28 10:33:01 2026
+Info: Command: quartus_pgm -c "USB-Blaster [USB-0]" -m JTAG -i -o ipv;output_files/leader_v3_epcs16.jic@1
+Info (213011): Using programming file output_files/leader_v3_epcs16.jic with checksum 0x1A7B8547 for device EP4CE6@1
+Info (209021): Performing CRC verification on device(s)
+Info (209011): Successfully performed operation(s)
+Info: Quartus Prime Programmer was successful. 0 errors, 0 warnings
+
+[jtag_download_v3_retry_20261228_102935.log]
+    Info: Processing started: Mon Dec 28 10:29:35 2026
+Info: Command: quartus_pgm -m JTAG -c "USB-Blaster [USB-0]" -o p;output_files/car.sof@1
+Info (213011): Using programming file output_files/car.sof with checksum 0x002C427C for device EP4CE6F17@1
+Info (209011): Successfully performed operation(s)
+Info: Quartus Prime Programmer was successful. 0 errors, 0 warnings
+
+[jtag_download_v3_20261228_102920.log]
+    Info: Processing started: Mon Dec 28 10:29:20 2026
+Info: Command: quartus_pgm -m JTAG -c "USB-Blaster [USB-0]" -o p;output_files/car.sof@1
+Info (213011): Using programming file output_files/car.sof with checksum 0x002C427C for device EP4CE6F17@1
+Error (209040): Can't access JTAG chain
+Error (209014): CONF_DONE pin failed to go high in device 1. Make sure all communication cables are securely connected, select a different device, check the power on the target system, or make sure all nCE pins are connected to GND. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number.
+Error (209040): Can't access JTAG chain
+Error: Quartus Prime Programmer was unsuccessful. 4 errors, 0 warnings

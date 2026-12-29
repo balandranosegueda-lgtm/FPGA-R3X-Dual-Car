@@ -1,0 +1,7 @@
+[program_flash_speed_780_900_450.log]
+    Info: Processing started: Sun Dec 27 23:06:16 2026
+Info: Command: quartus_pgm -c "USB-Blaster [USB-0]" -m JTAG -i -o ipv;output_files/car_speed_780_900_450_epcs16.jic@1
+Info (213011): Using programming file output_files/car_speed_780_900_450_epcs16.jic with checksum 0x1A70BCB6 for device EP4CE6@1
+Info (209021): Performing CRC verification on device(s)
+Info (209011): Successfully performed operation(s)
+Info: Quartus Prime Programmer was successful. 0 errors, 0 warnings

@@ -1,0 +1,13 @@
+[compile.log]
+Warning (10036): Verilog HDL or VHDL warning at car_top.vhd(29): object "bt_reset" assigned a value but never read File: <project>/rtl/car_top.vhd Line: 29
+Warning (10036): Verilog HDL or VHDL warning at car_top.vhd(40): object "err_l" assigned a value but never read File: <project>/rtl/car_top.vhd Line: 40
+Warning (10036): Verilog HDL or VHDL warning at car_top.vhd(40): object "err_r" assigned a value but never read File: <project>/rtl/car_top.vhd Line: 40
+Warning (10036): Verilog HDL or VHDL warning at car_top.vhd(41): object "clear_of_a" assigned a value but never read File: <project>/rtl/car_top.vhd Line: 41
+Warning (10036): Verilog HDL or VHDL warning at car_top.vhd(42): object "peer_mm" assigned a value but never read File: <project>/rtl/car_top.vhd Line: 42
+Warning (10036): Verilog HDL or VHDL warning at car_top.vhd(47): object "clear_d" assigned a value but never read File: <project>/rtl/car_top.vhd Line: 47
+Warning (10037): Verilog HDL or VHDL warning at solo_course.vhd(184): conditional expression evaluates to a constant File: <project>/rtl/solo_course.vhd Line: 184
+Warning (13024): Output pins are stuck at VCC or GND
+Warning (21074): Design contains 1 input pin(s) that do not drive logic
+Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Warning (169177): 16 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing Cyclone IV E Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.
+Info (293000): Quartus Prime Full Compilation was successful. 0 errors, 15 warnings

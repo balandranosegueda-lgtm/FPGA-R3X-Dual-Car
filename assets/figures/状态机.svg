@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="530" viewBox="0 0 1140 530" role="img" aria-labelledby="title desc">
+<title id="title">比赛监督与路线路段</title><desc id="desc">编码器窗口限定可识别位置，灰度帧确认实际标记 · V3 由 A 启动，V9 可先从后方找 A</desc>
+<style>
+text{font-family:'Microsoft YaHei UI','Noto Sans CJK SC',sans-serif;fill:#17273b}.title{font-size:30px;font-weight:700}.subtitle{font-size:14px;fill:#405672}.node-title{font-size:15px;font-weight:700}.code{font-family:Consolas,'Microsoft YaHei UI',monospace;font-size:12px;fill:#36536d}.copy{font-size:13px;fill:#405672}.section{font-size:15px;font-weight:700;fill:#214870}.node{fill:#fff;stroke:#8eabc1;stroke-width:1.2}.signal{fill:#e2f4ee;stroke:#24836f}.decision{fill:#e8efff;stroke:#456db1}.stop{fill:#fcece4;stroke:#a95137}.edge{fill:none;stroke:#476985;stroke-width:1.7;stroke-linejoin:round}.radio{stroke:#1d836e;stroke-dasharray:7 5}.wave{stroke:#086c87;stroke-width:2.5;fill:none}.trace2{stroke:#347f54}.grid{stroke:#a5b7c9;stroke-width:1;stroke-dasharray:4 4}
+</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#476985"/></marker></defs>
+<rect width="1140" height="530" fill="#f6f9fc"/>
+<text x="30" y="49" class="title" >比赛监督与路线路段</text><text x="31" y="76" class="subtitle" >编码器窗口限定可识别位置，灰度帧确认实际标记 · V3 由 A 启动，V9 可先从后方找 A</text>
+<text x="30" y="110" class="section" >比赛监督 · race_fsm</text>
+<g><rect x="32" y="127" width="182" height="60" rx="11" class="node "/><text x="47" y="152" class="node-title" >IDLE 待命</text><text x="47" y="174" class="code" >KEY1 / 串口 01</text></g>
+<g><rect x="270" y="127" width="196" height="60" rx="11" class="node signal"/><text x="285" y="152" class="node-title" >GO 运行</text><text x="285" y="174" class="code" >run = GO 且有许可</text></g>
+<g><rect x="550" y="127" width="208" height="60" rx="11" class="node stop"/><text x="565" y="152" class="node-title" >DONE 完赛</text><text x="565" y="174" class="code" >末圈 A 确认，鸣响</text></g>
+<g><rect x="862" y="127" width="235" height="60" rx="11" class="node stop"/><text x="877" y="152" class="node-title" >FAULT 故障</text><text x="877" y="174" class="code" >停驱，故障码与鸣响</text></g>
+<path d="M214 157 H270" class="edge " marker-end="url(#arrow)"/>
+<path d="M466 148 H550" class="edge " marker-end="url(#arrow)"/>
+<path d="M466 172 H499 V203 H979 V187" class="edge " marker-end="url(#arrow)"/>
+<text x="565" y="219" class="copy" >故障优先于完成</text>
+<text x="30" y="266" class="section" >赛道路段 · solo_course</text>
+<g><rect x="32" y="285" width="170" height="59" rx="11" class="node "/><text x="47" y="310" class="node-title" >SEEK_START_A</text><text x="47" y="332" class="code" >V9 从 A 后起跑</text></g>
+<g><rect x="249" y="285" width="165" height="59" rx="11" class="node "/><text x="264" y="310" class="node-title" >WAIT_B</text><text x="264" y="332" class="code" >A→B，850 开窗</text></g>
+<g><rect x="461" y="285" width="165" height="59" rx="11" class="node "/><text x="476" y="310" class="node-title" >SELECT_B</text><text x="476" y="332" class="code" >选左内 / 右外</text></g>
+<g><rect x="673" y="285" width="165" height="59" rx="11" class="node "/><text x="688" y="310" class="node-title" >LOCK_B</text><text x="688" y="332" class="code" >选簇与稳定脱岔</text></g>
+<g><rect x="887" y="285" width="210" height="59" rx="11" class="node "/><text x="902" y="310" class="node-title" >RUN_BRANCH</text><text x="902" y="332" class="code" >B→C/F，内圈灯亮</text></g>
+<path d="M202 315 H249" class="edge " marker-end="url(#arrow)"/>
+<path d="M414 315 H461" class="edge " marker-end="url(#arrow)"/>
+<path d="M626 315 H673" class="edge " marker-end="url(#arrow)"/>
+<path d="M838 315 H887" class="edge " marker-end="url(#arrow)"/>
+<g><rect x="887" y="389" width="210" height="59" rx="11" class="node "/><text x="902" y="414" class="node-title" >MERGE_D</text><text x="902" y="436" class="code" >合流形态确认</text></g>
+<g><rect x="645" y="389" width="187" height="59" rx="11" class="node "/><text x="660" y="414" class="node-title" >RETURN_A</text><text x="660" y="436" class="code" >D→E→A</text></g>
+<g><rect x="410" y="389" width="177" height="59" rx="11" class="node stop"/><text x="425" y="414" class="node-title" >FINISHED</text><text x="425" y="436" class="code" >最后一圈 A</text></g>
+<path d="M991 344 V389" class="edge " marker-end="url(#arrow)"/>
+<path d="M887 420 H832" class="edge " marker-end="url(#arrow)"/>
+<path d="M645 420 H587" class="edge " marker-end="url(#arrow)"/>
+<path d="M739 448 V483 H331 V344" class="edge " marker-end="url(#arrow)"/>
+<text x="427" y="475" class="copy" >前两圈到 A：换圈，累计清零</text>
+<text x="32" y="369" class="copy" >V3 从 WAIT_B 开始</text>
+<text x="32" y="512" class="subtitle" >B 失窗或锁定超时进入 FAILED；D 窗到期也允许进入 RETURN_A。完整门槛见文档 06。</text>
+</svg>

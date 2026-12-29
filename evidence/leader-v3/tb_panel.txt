@@ -1,0 +1,73 @@
+[tb_panel.log]
+# vsim -c -quiet -l tb_panel.log work.tb_panel -do "set BreakOnAssertion 2; run -all; quit -f"
+# Start time: 13:36:35 on Dec 29,2026
+# set BreakOnAssertion 2
+# 2
+#  run -all
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ps  Iteration: 0  Instance: /tb_panel/dut/race_mode/solo_nav/nav
+# ** Note: PASS SW0 default, increment, decrement, no repeat
+#    Time: 2736325 ns  Iteration: 1  Instance: /tb_panel
+# ** Note: PASS SW1 default, increment, decrement, no repeat
+#    Time: 5088325 ns  Iteration: 1  Instance: /tb_panel
+# ** Note: PASS SW2 default, increment, decrement, no repeat
+#    Time: 7440325 ns  Iteration: 1  Instance: /tb_panel
+# ** Note: PASS SW3 default, increment, decrement, no repeat
+#    Time: 9792325 ns  Iteration: 1  Instance: /tb_panel
+# ** Note: PASS SW4 default, increment, decrement, no repeat
+#    Time: 12144325 ns  Iteration: 1  Instance: /tb_panel
+# ** Note: PASS SW5 default, increment, decrement, no repeat
+#    Time: 14496325 ns  Iteration: 1  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 32541205 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 33062005 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 33582805 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 34103605 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 34624405 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 35781215 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 36302015 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 36822815 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 37343615 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 37864415 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: PASS reset retention, local delayed start, SW3 display, near stop, release and abort
+#    Time: 38548455 ns  Iteration: 1  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 49963335 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 50484135 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 51004935 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 51525735 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 1
+#    Time: 52046535 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: PASS A crossing 1 with no stop or beep
+#    Time: 54438455 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: PASS A crossing 2 with no stop or beep
+#    Time: 58418455 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 62253365 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: PASS lap 3 A, motor stop, 02 and buzzer
+#    Time: 62590585 ns  Iteration: 1  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 62774165 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 63294965 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 63815765 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: TX byte 2
+#    Time: 64336565 ns  Iteration: 0  Instance: /tb_panel
+# ** Note: PASS tb_panel: 5 GO, 5 abort, 5 GO, 5 finish
+#    Time: 70290585 ns  Iteration: 0  Instance: /tb_panel
+#  quit -f
+# End time: 13:37:13 on Dec 29,2026, Elapsed time: 0:00:38
+# Errors: 0, Warnings: 1

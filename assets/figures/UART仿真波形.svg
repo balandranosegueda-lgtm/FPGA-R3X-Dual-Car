@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="448" viewBox="0 0 1100 448" role="img" aria-labelledby="title desc">
+<title id="title">V3 UART 连续五帧仿真波形</title><desc id="desc">ModelSim 10.5b · tb_uart 实际 VCD 跳变 · 数字环回 · 时间单位 ms</desc>
+<style>
+text{font-family:'Microsoft YaHei UI','Noto Sans CJK SC',sans-serif;fill:#17273b}.title{font-size:30px;font-weight:700}.subtitle{font-size:14px;fill:#405672}.node-title{font-size:15px;font-weight:700}.code{font-family:Consolas,'Microsoft YaHei UI',monospace;font-size:12px;fill:#36536d}.copy{font-size:13px;fill:#405672}.section{font-size:15px;font-weight:700;fill:#214870}.node{fill:#fff;stroke:#8eabc1;stroke-width:1.2}.signal{fill:#e2f4ee;stroke:#24836f}.decision{fill:#e8efff;stroke:#456db1}.stop{fill:#fcece4;stroke:#a95137}.edge{fill:none;stroke:#476985;stroke-width:1.7;stroke-linejoin:round}.radio{stroke:#1d836e;stroke-dasharray:7 5}.wave{stroke:#086c87;stroke-width:2.5;fill:none}.trace2{stroke:#347f54}.grid{stroke:#a5b7c9;stroke-width:1;stroke-dasharray:4 4}
+</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#476985"/></marker></defs>
+<rect width="1100" height="448" fill="#f6f9fc"/>
+<text x="30" y="49" class="title" >V3 UART 连续五帧仿真波形</text><text x="31" y="76" class="subtitle" >ModelSim 10.5b · tb_uart 实际 VCD 跳变 · 数字环回 · 时间单位 ms</text>
+<text x="31" y="105" class="section" >启动组：五帧 0x01，首帧停止位中心后许可置位</text>
+<text x="45" y="156" class="code" >TX</text>
+<text x="45" y="203" class="code" >permit</text>
+<line x1="141.29419561243145" y1="123" x2="141.29419561243145" y2="217" class="grid"/>
+<text x="141.29419561243145" y="236" class="code" text-anchor="middle">0.200</text>
+<text x="229.36366544789763" y="126" class="code" text-anchor="middle">01</text>
+<line x1="317.43313528336387" y1="123" x2="317.43313528336387" y2="217" class="grid"/>
+<text x="317.43313528336387" y="236" class="code" text-anchor="middle">1.242</text>
+<text x="405.50260511883" y="126" class="code" text-anchor="middle">01</text>
+<line x1="493.57207495429617" y1="123" x2="493.57207495429617" y2="217" class="grid"/>
+<text x="493.57207495429617" y="236" class="code" text-anchor="middle">2.283</text>
+<text x="581.6415447897623" y="126" class="code" text-anchor="middle">01</text>
+<line x1="669.7110146252286" y1="123" x2="669.7110146252286" y2="217" class="grid"/>
+<text x="669.7110146252286" y="236" class="code" text-anchor="middle">3.325</text>
+<text x="757.7804844606948" y="126" class="code" text-anchor="middle">01</text>
+<line x1="845.849954296161" y1="123" x2="845.849954296161" y2="217" class="grid"/>
+<text x="845.849954296161" y="236" class="code" text-anchor="middle">4.366</text>
+<text x="933.9194241316272" y="126" class="code" text-anchor="middle">01</text>
+<line x1="1021.9888939670932" y1="123" x2="1021.9888939670932" y2="217" class="grid"/>
+<text x="1021.9888939670932" y="236" class="code" text-anchor="middle">5.408</text>
+<path d="M 121 141 H 141.29419561243145 V 162 H 158.90808957952467 V 141 H 176.52198354661792 V 162 H 299.81924131627056 V 141 H 317.43313528336387 V 162 H 335.04702925045706 V 141 H 352.66092321755025 V 162 H 475.958180987203 V 141 H 493.57207495429617 V 162 H 511.1859689213894 V 141 H 528.7998628884827 V 162 H 652.0971206581353 V 141 H 669.7110146252286 V 162 H 687.3249085923218 V 141 H 704.938802559415 V 162 H 828.2360603290676 V 141 H 845.849954296161 V 162 H 863.4638482632542 V 141 H 881.0777422303473 V 162 H 1004.375 V 141 H1046" class="wave "/>
+<path d="M 121 208 H 308.63633455210237 V 187 H1046" class="wave trace2"/><text x="31" y="271" class="section" >暂停组：五帧 0x02，首帧停止位中心后许可清零</text>
+<text x="45" y="322" class="code" >TX</text>
+<text x="45" y="369" class="code" >permit</text>
+<line x1="141.2941956124314" y1="289" x2="141.2941956124314" y2="383" class="grid"/>
+<text x="141.2941956124314" y="402" class="code" text-anchor="middle">8.000</text>
+<text x="229.36366544789752" y="292" class="code" text-anchor="middle">02</text>
+<line x1="317.43313528336387" y1="289" x2="317.43313528336387" y2="383" class="grid"/>
+<text x="317.43313528336387" y="402" class="code" text-anchor="middle">9.042</text>
+<text x="405.50260511883" y="292" class="code" text-anchor="middle">02</text>
+<line x1="493.57207495429606" y1="289" x2="493.57207495429606" y2="383" class="grid"/>
+<text x="493.57207495429606" y="402" class="code" text-anchor="middle">10.083</text>
+<text x="581.6415447897622" y="292" class="code" text-anchor="middle">02</text>
+<line x1="669.7110146252286" y1="289" x2="669.7110146252286" y2="383" class="grid"/>
+<text x="669.7110146252286" y="402" class="code" text-anchor="middle">11.125</text>
+<text x="757.7804844606948" y="292" class="code" text-anchor="middle">02</text>
+<line x1="845.8499542961607" y1="289" x2="845.8499542961607" y2="383" class="grid"/>
+<text x="845.8499542961607" y="402" class="code" text-anchor="middle">12.166</text>
+<text x="933.9194241316269" y="292" class="code" text-anchor="middle">02</text>
+<line x1="1021.9888939670932" y1="289" x2="1021.9888939670932" y2="383" class="grid"/>
+<text x="1021.9888939670932" y="402" class="code" text-anchor="middle">13.208</text>
+<path d="M 121 307 H 141.2941956124314 V 328 H 176.52198354661795 V 307 H 194.13587751371125 V 328 H 299.81924131627056 V 307 H 317.43313528336387 V 328 H 352.6609232175505 V 307 H 370.27481718464344 V 328 H 475.9581809872031 V 307 H 493.5720749542961 V 328 H 528.7998628884827 V 307 H 546.4137568555759 V 328 H 652.0971206581353 V 307 H 669.7110146252286 V 328 H 704.9388025594151 V 307 H 722.5526965265084 V 328 H 828.2360603290678 V 307 H 845.8499542961612 V 328 H 881.0777422303473 V 307 H 898.6916361974406 V 328 H 1004.375 V 307 H1046" class="wave "/>
+<path d="M 121 353 H 308.63633455210237 V 374 H1046" class="wave trace2"/><text x="31" y="428" class="subtitle" >虚线为帧边界，相邻边界间隔 1.0416 ms。图未包含测试台后续的 STOP 抢占用例。</text>
+</svg>

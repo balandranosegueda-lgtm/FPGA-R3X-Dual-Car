@@ -1,0 +1,45 @@
+[tb_uart.log]
+# vsim -c -quiet -l tb_uart.log work.tb_uart -do "set BreakOnAssertion 2; run -all; quit -f"
+# Start time: 13:36:32 on Dec 29,2026
+# set BreakOnAssertion 2
+# 2
+#  run -all
+# ** Note: frame 1 starts at 200010000 ps data 1
+#    Time: 1189593327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 2 starts at 1241610000 ps data 1
+#    Time: 2231193327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 3 starts at 2283210000 ps data 1
+#    Time: 3272793327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 4 starts at 3324810000 ps data 1
+#    Time: 4314393327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 5 starts at 4366410000 ps data 1
+#    Time: 5355993327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 6 starts at 8000010000 ps data 2
+#    Time: 8989593327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 7 starts at 9041610000 ps data 2
+#    Time: 10031193327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 8 starts at 10083210000 ps data 2
+#    Time: 11072793327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 9 starts at 11124810000 ps data 2
+#    Time: 12114393327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 10 starts at 12166410000 ps data 2
+#    Time: 13155993327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: PASS contiguous 5x01, 5x02 at 52080 clocks per frame, V8 loopback
+#    Time: 13620 us  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 11 starts at 13720010000 ps data 1
+#    Time: 14709593327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 12 starts at 14761610000 ps data 2
+#    Time: 15751193327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 13 starts at 15803210000 ps data 2
+#    Time: 16792793327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 14 starts at 16844810000 ps data 2
+#    Time: 17834393327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 15 starts at 17886410000 ps data 2
+#    Time: 18875993327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: frame 16 starts at 18928010000 ps data 2
+#    Time: 19917593327 ps  Iteration: 0  Instance: /tb_uart
+# ** Note: PASS tb_uart: 50MHz 9600 8N1, stop replaces four pending GO bytes without a gap
+#    Time: 20870 us  Iteration: 0  Instance: /tb_uart
+#  quit -f
+# End time: 13:36:33 on Dec 29,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

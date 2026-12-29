@@ -1,0 +1,7 @@
+[follower-v9-quartus.txt]
+    Info: Processing started: Tue Dec 29 13:40:32 2026
+    Info: Processing started: Tue Dec 29 13:40:36 2026
+    Info: Processing started: Tue Dec 29 13:41:13 2026
+    Info: Processing started: Tue Dec 29 13:41:27 2026
+    Info: Processing started: Tue Dec 29 13:41:28 2026
+Info (293000): Quartus Prime Full Compilation was successful. 0 errors, 13 warnings

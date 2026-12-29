@@ -1,0 +1,6 @@
+/quartus/** -text
+/firmware/** -text
+*.docx -text
+*.pdf -text
+*.png -text
+*.jpeg -text
